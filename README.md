@@ -105,3 +105,7 @@ Each is an XML comment `<!-- Kvasir: ... -->` next to the change, with its RM043
 
 The J-Link device is `STM32F413RG` (in `libjlinkarm.so`'s list). The UF2 family id 0x57755a57 is
 the registry's STM32F4.
+
+## License
+
+MIT, see [LICENSE](LICENSE). `chip.svd` comes from STMicroelectronics under the Apache License 2.0 (its header).
